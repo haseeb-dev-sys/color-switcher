@@ -1,0 +1,21 @@
+body {
+  text-align: center;
+  padding-top: 80px;
+  transition: background 0.3s ease;
+  font-family: Arial;
+}
+
+button {
+  padding: 15px 30px;
+  margin: 10px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-size: 18px;
+  border-radius: 8px;
+}
+
+button[data-color="red"] { background: red; }
+button[data-color="blue"] { background: blue; }
+button[data-color="green"] { background: green; }
+button[data-color="yellow"] { background: goldenrod; }
